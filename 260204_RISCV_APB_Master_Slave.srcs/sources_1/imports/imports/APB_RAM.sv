@@ -3,7 +3,6 @@
 module APB_RAM (
     // global signals
     input  logic        PCLK,
-    input  logic        PRESET,
     // APB Interface Signals
     input  logic [31:0] PADDR,
     input  logic        PWRITE,
